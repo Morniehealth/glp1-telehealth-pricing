@@ -1,0 +1,35 @@
+{
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "version": "2026.12",
+  "creators": [
+    {
+      "name": "Mornie Health Inc."
+    }
+  ],
+  "title": "Mornie GLP-1 Telehealth Pricing Index (December 2026)",
+  "description": "<p>Self-pay prices for compounded semaglutide and tirzepatide at U.S. online telehealth programs, with brand-name Wegovy and Zepbound self-pay prices for reference: 146 plan rows from 35 sellers, plus fees and policies for 33 programs. December 2026 edition (version 2026.12), checked December 3 and 4, 2026.</p><p>Files: <code>mornie-glp1-pricing-index-2026-12.csv</code> (one row per listed plan: plan length, upfront payment, monthly equivalent, 3-, 6- and 12-month cost, fees, dose rules, refund terms, pharmacy disclosure, certification seal, source URL and date checked); <code>mornie-glp1-pricing-index-2026-12.json</code> (the same rows with a data dictionary and summary); <code>mornie-glp1-providers-2026-12.csv</code> (one row per program: billing model, minimum commitment, membership, consultation and shipping fees, cancellation and refund terms, pharmacy disclosure, state restrictions, sources and date checked).</p><p>Collected by manual review of public pricing, plan, terms and refund pages, with no purchases or intakes. Every row links to its public source and the date it was checked. Mornie Health Inc. publishes this dataset and sells compounded semaglutide and tirzepatide; its 8 plan rows are marked publisher = yes and are not counted in summary figures. Compounded medications are not FDA-approved, and compounded and brand-name medications are not interchangeable. Methodology, versions and corrections: <a href=\"https://mornie.health/research/glp-1-data\">https://mornie.health/research/glp-1-data</a></p>",
+  "keywords": [
+    "GLP-1",
+    "compounded semaglutide",
+    "compounded tirzepatide",
+    "telehealth pricing",
+    "drug prices",
+    "weight management",
+    "Wegovy",
+    "Zepbound"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/Morniehealth/glp1-telehealth-pricing",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://mornie.health/research/glp-1-data",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}
