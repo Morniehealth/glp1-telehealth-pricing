@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Mornie GLP-1 Telehealth Pricing Index (December 2026)"
+authors:
+  - name: "Mornie Health Inc."
+version: "2026.12"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+url: "https://mornie.health/research/glp-1-data"
+repository: "https://huggingface.co/datasets/Morniehealth/glp1-telehealth-pricing"
+abstract: "Self-pay prices for compounded semaglutide and tirzepatide at U.S. online telehealth programs, with brand-name reference prices: 146 plan rows from 35 sellers and fees and policies for 33 programs, each with its public source and the date checked."
+keywords:
+  - "GLP-1"
+  - "compounded semaglutide"
+  - "compounded tirzepatide"
+  - "telehealth pricing"
+  - "drug prices"
+  - "weight management"
+  - "Wegovy"
+  - "Zepbound"
